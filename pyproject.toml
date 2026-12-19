@@ -1,0 +1,32 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "registre_extractor"
+version = "1.0.0"
+requires-python = ">=3.14"
+
+dependencies = [
+    "fastapi[standard]",
+    "agent-detector==2.0.0",
+    "google-auth==2.63.5",
+    "google-genai==3.9.0",
+    "googleapis-common-protos==1.76.0",
+    "openai==3.68.0",
+    "pydantic==2.14.4",
+    "pytest==9.2.0",
+    "python-dotenv==1.2.4",
+    "python-multipart==0.0.37",
+    "PyYAML==6.0.5",
+    "requests==2.34.2",
+    "uvicorn==0.56.0",
+    "websockets==17.4",
+]
+
+[project.urls]
+Repository = "https://github.com/rayshark09/orchestration/tree/master/registre_extractor"
+
+[tool.fastapi]
+entrypoint = "main.app:app"

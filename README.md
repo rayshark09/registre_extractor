@@ -24,7 +24,7 @@ Mais dès qu'on veut un **automatisme métier cadré** dans un espace de travail
 
 ## La démo (`registre-extractor-ui`)
 
-Pour tester visuellement le flux sans obliger qui que ce soit à gérer une auth OAuth Google côté visiteur (on rappelle que le but est d'avoir un tableaur ou même une base de données), on a branché une petite démo web : **https://registre-extractor-ui.vercel.app**. Pour cette démo, l'idée est d'envoyer l'image + le schéma déclaré, de récupérer les lignes structurées et de les pousser dans un store côté navigateur pour mettre à jour un tableau. Ce qu'il faut connaitre:
+Pour tester visuellement le flux sans obliger qui que ce soit à gérer une auth OAuth Google côté visiteur (on rappelle que le but est d'avoir un tableaur ou même une base de données), on a branché une petite démo web : **https://registre-extractor-ui.vercel.app**, et un jeu de données de test téléchargeable [ici](https://drive.usercontent.google.com/download?id=16JPYAEsWGS2Se1wU55ReoaBPAfpODSj5&export=download). Pour cette démo, l'idée est d'envoyer l'image + le schéma déclaré, de récupérer les lignes structurées et de les pousser dans un store côté navigateur pour mettre à jour un tableau. Ce qu'il faut connaitre:
 
 - **Un fichier**: conteneur d'image specifique à un registre (par exemple les arrivée/départ du mois de janvier);
 - **Une image**: image du registre;
